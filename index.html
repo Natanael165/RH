@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Plataforma RH – Lançamentos no Sistema Domínio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f4f6f8;
+      color:#333;
+    }
+    header{
+      background:#1e293b;
+      color:#fff;
+      padding:20px;
+      text-align:center;
+    }
+    header h1{margin:0;font-size:28px;}
+    header p{margin:5px 0 0;opacity:.9}
+
+    nav{
+      background:#0f172a;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+    nav button{
+      background:none;
+      border:none;
+      color:#fff;
+      padding:15px 20px;
+      cursor:pointer;
+      font-size:15px;
+    }
+    nav button:hover{
+      background:#1e293b;
+    }
+
+    main{
+      padding:20px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    section{
+      display:none;
+      background:#fff;
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 2px 6px rgba(0,0,0,.08);
+    }
+    section.active{display:block;}
+
+    h2{color:#1e293b;margin-top:0}
+    h3{color:#334155}
+
+    .box{
+      background:#f1f5f9;
+      padding:15px;
+      border-left:5px solid #2563eb;
+      margin:15px 0;
+      border-radius:5px;
+    }
+
+    ul{padding-left:20px}
+    li{margin:6px 0}
+
+    .passo{
+      background:#ecfeff;
+      border:1px solid #67e8f9;
+      padding:15px;
+      border-radius:8px;
+      margin:12px 0;
+    }
+
+    .exemplo{
+      background:#fef3c7;
+      border:1px solid #fde68a;
+      padding:15px;
+      border-radius:8px;
+      margin:12px 0;
+    }
+
+    footer{
+      text-align:center;
+      padding:15px;
+      font-size:14px;
+      color:#555;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Plataforma RH – Lançamentos no Sistema Domínio</h1>
+  <p>Guia prático e didático – Rotinas de Departamento Pessoal</p>
+</header>
+
+<nav>
+  <button onclick="mostrar('inicio')">Início</button>
+  <button onclick="mostrar('cadastro')">Cadastro do Funcionário</button>
+  <button onclick="mostrar('eventos')">Eventos da Folha</button>
+  <button onclick="mostrar('folha')">Folha de Pagamento</button>
+  <button onclick="mostrar('ponto')">Ponto e Horas</button>
+  <button onclick="mostrar('ferias')">Férias</button>
+  <button onclick="mostrar('rescisao')">Rescisão</button>
+  <button onclick="mostrar('encargos')">Encargos</button>
+  <button onclick="mostrar('rotina')">Rotina Mensal RH</button>
+  <button onclick="mostrar('treinamento')">Modo Treinamento</button>
+  <button onclick="mostrar('empresa')">Empresa Exemplo</button>
+  <button onclick="mostrar('simulador')">Simulador Completo</button>
+  <button onclick="mostrar('decimo')">13º Salário</button>
+  <button onclick="mostrar('ferias2')">Férias Simuladas</button>
+  <button onclick="mostrar('rescisao2')">Rescisão Simulada</button>
+  <button onclick="mostrar('avaliacao')">Avaliação</button>
+</nav>
+
+<main>
+
+<section id="inicio" class="active">
+  <h2>📌 Visão Geral</h2>
+  <p>Esta plataforma explica <b>como são feitos os lançamentos de RH no Sistema Domínio</b>, focando apenas no <b>Departamento Pessoal</b>.</p>
+
+  <div class="box">
+    <b>Objetivo:</b> ensinar de forma simples, passo a passo, como lançar informações corretas para gerar folha, encargos e obrigações.
+  </div>
+
+  <h3>Fluxo básico no Domínio</h3>
+  <ul>
+    <li>Cadastro do funcionário</li>
+    <li>Configuração de eventos</li>
+    <li>Lançamentos mensais</li>
+    <li>Geração da folha</li>
+    <li>Cálculo de encargos</li>
+  </ul>
+</section>
+
+<section id="cadastro">
+  <h2>👤 Cadastro do Funcionário</h2>
+
+  <div class="passo">
+    <b>Caminho no Domínio:</b><br>
+    Folha de Pagamento → Funcionários → Cadastro
+  </div>
+
+  <h3>Dados principais</h3>
+  <ul>
+    <li>Nome completo</li>
+    <li>CPF / RG</li>
+    <li>Data de admissão</li>
+    <li>Tipo de contrato</li>
+    <li>Salário base</li>
+  </ul>
+
+  <div class="exemplo">
+    <b>Exemplo:</b><br>
+    Salário mensal: R$ 2.000,00<br>
+    Tipo: CLT – Prazo indeterminado
+  </div>
+</section>
+
+<section id="eventos">
+  <h2>🧾 Eventos da Folha</h2>
+
+  <p>Eventos são códigos que representam ganhos e descontos.</p>
+
+  <div class="passo">
+    <b>Caminho:</b><br>
+    Folha → Eventos
+  </div>
+
+  <h3>Eventos mais usados</h3>
+  <ul>
+    <li>Salário</li>
+    <li>Horas extras</li>
+    <li>DSR</li>
+    <li>INSS</li>
+    <li>FGTS</li>
+    <li>Vale transporte</li>
+  </ul>
+
+  <div class="exemplo">
+    <b>Exemplo:</b><br>
+    Evento 050 – Hora Extra 50%<br>
+    Tipo: Provento<br>
+    Incide em INSS e FGTS
+  </div>
+</section>
+
+<section id="folha">
+  <h2>💰 Folha de Pagamento</h2>
+
+  <div class="passo">
+    <b>Caminho:</b><br>
+    Folha → Cálculos → Folha Mensal
+  </div>
+
+  <h3>O que o sistema calcula</h3>
+  <ul>
+    <li>Salário bruto</li>
+    <li>Descontos legais (INSS)</li>
+    <li>FGTS</li>
+    <li>Salário líquido</li>
+  </ul>
+
+  <h3>🧮 Simulador Didático de Folha</h3>
+  <div class="box">
+    Preencha os dados abaixo para entender como o Domínio gera a folha.
+  </div>
+
+  <label>Salário Base (R$):</label><br>
+  <input type="number" id="salario" value="2000" style="padding:6px;width:200px"><br><br>
+
+  <label>Horas Extras 50%:</label><br>
+  <input type="number" id="horaextra" value="10" style="padding:6px;width:200px"><br><br>
+
+  <button onclick="calcularFolha()" style="padding:10px 20px;background:#2563eb;color:#fff;border:none;border-radius:6px;cursor:pointer">
+    Gerar Folha de Pagamento
+  </button>
+
+  <div id="resultado" class="exemplo" style="margin-top:20px;display:none"></div>
+</section>
+
+<section id="ponto">
+  <h2>⏱️ Ponto e Horas Extras</h2>
+
+  <p>As horas podem ser lançadas manualmente ou importadas.</p>
+
+  <div class="passo">
+    <b>Caminho:</b><br>
+    Folha → Lançamentos → Eventos Variáveis
+  </div>
+
+  <ul>
+    <li>Horas extras 50% e 100%</li>
+    <li>Faltas</li>
+    <li>Atrasos</li>
+  </ul>
+</section>
+
+<section id="ferias">
+  <h2>🏖️ Férias</h2>
+
+  <div class="passo">
+    <b>Caminho:</b><br>
+    Folha → Férias → Programação
+  </div>
+
+  <h3>Cálculos automáticos</h3>
+  <ul>
+    <li>Salário férias</li>
+    <li>1/3 constitucional</li>
+    <li>Desconto INSS</li>
+  </ul>
+
+  <div class="exemplo">
+    <b>Exemplo:</b><br>
+    Salário: R$ 2.000,00<br>
+    1/3: R$ 666,67
+  </div>
+</section>
+
+<section id="rescisao">
+  <h2>❌ Rescisão</h2>
+
+  <div class="passo">
+    <b>Caminho:</b><br>
+    Folha → Rescisão → Cálculo
+  </div>
+
+  <ul>
+    <li>Saldo de salário</li>
+    <li>Férias proporcionais</li>
+    <li>13º proporcional</li>
+    <li>Multa FGTS (se houver)</li>
+  </ul>
+</section>
+
+<section id="encargos">
+  <h2>📊 Encargos e Obrigações</h2>
+
+  <div class="passo">
+    <b>Caminho:</b><br>
+    Folha → Encargos
+  </div>
+
+  <ul>
+    <li>INSS</li>
+    <li>FGTS</li>
+    <li>eSocial</li>
+    <li>DCTFWeb</li>
+  </ul>
+
+  <div class="box">
+    O Domínio gera automaticamente as guias após a folha estar correta.
+  </div>
+</section>
+
+
+<section id="rotina">
+  <h2>🔁 Rotina Mensal de RH no Sistema Domínio</h2>
+
+  <p>Esta é a <b>rotina prática completa</b> que o Departamento Pessoal segue todos os meses no Domínio.</p>
+
+  <div class="box">
+    Pense nesta rotina como um <b>checklist obrigatório</b>. Se seguir nesta ordem, a folha fecha correta.
+  </div>
+
+  <h3>📅 Etapa 1 – Conferência Inicial</h3>
+  <div class="passo">
+    ✔ Conferir funcionários ativos<br>
+    ✔ Verificar admissões e demissões do mês<br>
+    ✔ Conferir salários e cargos
+  </div>
+
+  <p><b>Caminho:</b> Folha → Funcionários → Cadastro</p>
+
+  <h3>⏱️ Etapa 2 – Ponto e Movimentações</h3>
+  <div class="passo">
+    ✔ Lançar horas extras<br>
+    ✔ Lançar faltas e atrasos<br>
+    ✔ Conferir DSR
+  </div>
+
+  <p><b>Caminho:</b> Folha → Lançamentos → Eventos Variáveis</p>
+
+  <h3>💰 Etapa 3 – Conferência da Folha</h3>
+  <div class="passo">
+    ✔ Gerar folha mensal<br>
+    ✔ Conferir salário bruto<br>
+    ✔ Conferir INSS e FGTS<br>
+    ✔ Conferir salário líquido
+  </div>
+
+  <p><b>Caminho:</b> Folha → Cálculos → Folha Mensal</p>
+
+  <h3>🏖️ Etapa 4 – Férias (se houver)</h3>
+  <div class="passo">
+    ✔ Programar férias<br>
+    ✔ Conferir 1/3 constitucional<br>
+    ✔ Conferir descontos
+  </div>
+
+  <p><b>Caminho:</b> Folha → Férias</p>
+
+  <h3>❌ Etapa 5 – Rescisão (se houver)</h3>
+  <div class="passo">
+    ✔ Calcular rescisão<br>
+    ✔ Conferir verbas rescisórias<br>
+    ✔ Conferir FGTS e multa
+  </div>
+
+  <p><b>Caminho:</b> Folha → Rescisão</p>
+
+  <h3>📊 Etapa 6 – Encargos e Obrigações</h3>
+  <div class="passo">
+    ✔ Gerar FGTS<br>
+    ✔ Conferir INSS (DCTFWeb)<br>
+    ✔ Conferir eSocial
+  </div>
+
+  <p><b>Caminho:</b> Folha → Encargos</p>
+
+  <div class="exemplo">
+    <b>Regra de Ouro do RH:</b><br>
+    ❝ Nunca gere encargos sem conferir a folha ❞
+  </div>
+</section>
+
+
+<section id="erros">
+  <h2>⚠️ Erros Comuns na Rotina de RH (e Como Corrigir)</h2>
+
+  <p>Esta seção mostra os <b>erros mais comuns no Sistema Domínio</b> durante a rotina mensal de RH e como resolver cada um.</p>
+
+  <h3>❌ Erro 1 – Salário errado no cadastro</h3>
+  <div class="passo">
+    <b>Problema:</b> Folha gera valores incorretos.<br>
+    <b>Causa:</b> Salário base errado no cadastro do funcionário.<br>
+    <b>Solução:</b> Conferir e corrigir antes de recalcular a folha.
+  </div>
+  <p><b>Caminho:</b> Folha → Funcionários → Cadastro</p>
+
+  <h3>❌ Erro 2 – Hora extra lançada no evento errado</h3>
+  <div class="passo">
+    <b>Problema:</b> INSS ou FGTS calculado errado.<br>
+    <b>Causa:</b> Evento não configurado para incidir encargos.<br>
+    <b>Solução:</b> Usar evento correto (50% ou 100%) e recalcular.
+  </div>
+  <p><b>Caminho:</b> Folha → Lançamentos → Eventos Variáveis</p>
+
+  <h3>❌ Erro 3 – Esquecer de recalcular a folha</h3>
+  <div class="passo">
+    <b>Problema:</b> Valores antigos permanecem.<br>
+    <b>Causa:</b> Lançamento feito após cálculo.<br>
+    <b>Solução:</b> Recalcular a folha mensal.
+  </div>
+
+  <h3>❌ Erro 4 – Gerar encargos antes de conferir</h3>
+  <div class="passo">
+    <b>Problema:</b> Guia errada (INSS / FGTS).<br>
+    <b>Causa:</b> Folha com erro não conferida.<br>
+    <b>Solução:</b> Sempre conferir folha antes dos encargos.
+  </div>
+
+  <h3>❌ Erro 5 – Férias lançadas no mês errado</h3>
+  <div class="passo">
+    <b>Problema:</b> Duplicidade de pagamento.<br>
+    <b>Causa:</b> Falta de atenção na competência.<br>
+    <b>Solução:</b> Conferir período aquisitivo e competência.
+  </div>
+
+  <div class="exemplo">
+    <b>Regra prática:</b><br>
+    ❝ Erro na folha quase sempre é erro de lançamento ❞
+  </div>
+</section>
+
+
+<section id="treinamento">
+  <h2>🎓 Modo Treinamento – Passo a Passo no Domínio</h2>
+  <p>Este modo simula o <b>treinamento real de um analista de RH</b>. Siga a ordem. Só avance depois de conferir cada etapa.</p>
+
+  <div class="box">
+    Objetivo: fechar a folha mensal sem erros, como em uma empresa real.
+  </div>
+
+  <h3>PASSO 1 – Conferir Cadastro do Funcionário</h3>
+  <div class="passo">
+    ✔ Salário correto<br>
+    ✔ Data de admissão<br>
+    ✔ Tipo de contrato<br>
+    ✔ Cargo e jornada
+  </div>
+  <p><b>Caminho:</b> Folha → Funcionários → Cadastro</p>
+
+  <h3>PASSO 2 – Conferir Eventos Fixos</h3>
+  <div class="passo">
+    ✔ Salário base<br>
+    ✔ Vale transporte (se houver)<br>
+    ✔ Benefícios fixos
+  </div>
+  <p><b>Caminho:</b> Folha → Eventos → Fixos</p>
+
+  <h3>PASSO 3 – Lançar Eventos Variáveis</h3>
+  <div class="passo">
+    ✔ Horas extras 50% / 100%<br>
+    ✔ Faltas<br>
+    ✔ Atrasos
+  </div>
+  <p><b>Caminho:</b> Folha → Lançamentos → Eventos Variáveis</p>
+
+  <h3>PASSO 4 – Gerar Folha Mensal</h3>
+  <div class="passo">
+    ✔ Conferir salário bruto<br>
+    ✔ Conferir descontos de INSS<br>
+    ✔ Conferir salário líquido
+  </div>
+  <p><b>Caminho:</b> Folha → Cálculos → Folha Mensal</p>
+
+  <h3>PASSO 5 – Conferir Encargos</h3>
+  <div class="passo">
+    ✔ FGTS 8%<br>
+    ✔ INSS (DCTFWeb)<br>
+    ✔ eSocial
+  </div>
+  <p><b>Caminho:</b> Folha → Encargos</p>
+
+  <h3>PASSO 6 – Finalização do Mês</h3>
+  <div class="passo">
+    ✔ Folha conferida<br>
+    ✔ Encargos conferidos<br>
+    ✔ Documentos prontos para envio
+  </div>
+
+  <div class="exemplo">
+    <b>Checklist Final:</b><br>
+    ❝ Se a folha estiver certa, os encargos estarão certos ❞
+  </div>
+</section>
+
+
+<section id="empresa">
+  <h2>🏢 Empresa Exemplo – Fechamento de Mês Completo</h2>
+  <p>Vamos simular uma <b>empresa fictícia</b> para entender o fechamento real no Domínio.</p>
+
+  <div class="box">
+    <b>Empresa:</b> Alfa Serviços LTDA<br>
+    <b>Funcionário:</b> João da Silva<br>
+    <b>Cargo:</b> Auxiliar Administrativo<br>
+    <b>Salário:</b> R$ 2.200,00<br>
+    <b>Jornada:</b> 220h mensais
+  </div>
+
+  <h3>Movimentações do mês</h3>
+  <ul>
+    <li>10 horas extras 50%</li>
+    <li>Vale transporte: R$ 180,00</li>
+    <li>Sem faltas</li>
+  </ul>
+
+  <div class="exemplo">
+    <b>Resultado esperado:</b><br>
+    ✔ Salário bruto correto<br>
+    ✔ Descontos legais corretos<br>
+    ✔ Encargos corretos
+  </div>
+</section>
+
+<section id="simulador">
+  <h2>🧮 Simulador Completo de Folha</h2>
+
+  <label>Salário Base (R$):</label><br>
+  <input type="number" id="s_salario" value="2200" style="padding:6px;width:200px"><br><br>
+
+  <label>Horas Extras 50%:</label><br>
+  <input type="number" id="s_horaextra" value="10" style="padding:6px;width:200px"><br><br>
+
+  <label>Vale Transporte (R$):</label><br>
+  <input type="number" id="s_vt" value="180" style="padding:6px;width:200px"><br><br>
+
+  <button onclick="calcularCompleto()" style="padding:10px 20px;background:#16a34a;color:#fff;border:none;border-radius:6px;cursor:pointer">
+    Calcular Folha Completa
+  </button>
+
+  <div id="res_completo" class="exemplo" style="margin-top:20px;display:none"></div>
+</section>
+
+
+<section id="decimo">
+  <h2>🎄 13º Salário – Simulação</h2>
+  <p>O 13º salário corresponde a <b>1/12 do salário por mês trabalhado</b>.</p>
+  <div class="box">Exemplo: funcionário com 12 meses trabalhados.</div>
+  <div class="exemplo">
+    Salário: R$ 2.200,00<br>
+    13º Bruto: R$ 2.200,00<br>
+    INSS: R$ 198,00<br>
+    Líquido: R$ 2.002,00
+  </div>
+</section>
+
+<section id="ferias2">
+  <h2>🏖️ Férias – Simulação Completa</h2>
+  <p>As férias incluem salário + <b>1/3 constitucional</b>.</p>
+  <div class="exemplo">
+    Salário: R$ 2.200,00<br>
+    1/3 Constitucional: R$ 733,33<br>
+    Bruto Férias: R$ 2.933,33<br>
+    INSS: R$ 264,00<br>
+    Líquido: R$ 2.669,33
+  </div>
+</section>
+
+<section id="rescisao2">
+  <h2>❌ Rescisão – Simulação</h2>
+  <p>Simulação de <b>rescisão sem justa causa</b>.</p>
+  <div class="exemplo">
+    Saldo de salário: R$ 1.100,00<br>
+    Férias proporcionais: R$ 733,33<br>
+    13º proporcional: R$ 1.100,00<br>
+    Multa FGTS: R$ 352,00<br>
+    <b>Total a pagar:</b> R$ 3.285,33
+  </div>
+</section>
+
+<section id="avaliacao">
+  <h2>📝 Avaliação Final – Treinamento RH</h2>
+  <ol>
+    <li>Qual o primeiro passo antes de gerar a folha?</li>
+    <li>Onde lançar horas extras no Domínio?</li>
+    <li>O que acontece se não recalcular a folha?</li>
+    <li>Quando gerar encargos?</li>
+    <li>O que compõe as férias?</li>
+  </ol>
+  <div class="box">Use estas questões como exercício ou prova prática.</div>
+</section>
+
+</main>
+
+<footer>
+  Plataforma didática RH – Sistema Domínio | Uso educacional
+</footer>
+
+<script>
+  function mostrar(id){
+    document.querySelectorAll('section').forEach(sec=>sec.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+
+  function calcularFolha(){
+    const salario = Number(document.getElementById('salario').value);
+    const horas = Number(document.getElementById('horaextra').value);
+
+    const valorHora = salario / 220;
+    const valorHoraExtra = valorHora * 1.5 * horas;
+
+    const bruto = salario + valorHoraExtra;
+    const inss = bruto * 0.09;
+    const fgts = bruto * 0.08;
+    const liquido = bruto - inss;
+
+    const resultado = document.getElementById('resultado');
+    resultado.style.display = 'block';
+    resultado.innerHTML = `
+      <b>📄 Folha de Pagamento – Exemplo</b><br><br>
+      Salário Base: R$ ${salario.toFixed(2)}<br>
+      Horas Extras 50%: R$ ${valorHoraExtra.toFixed(2)}<br>
+      <hr>
+      <b>Salário Bruto:</b> R$ ${bruto.toFixed(2)}<br>
+      INSS (9%): R$ ${inss.toFixed(2)}<br>
+      FGTS (8%): R$ ${fgts.toFixed(2)}<br>
+      <hr>
+      <b>Salário Líquido:</b> R$ ${liquido.toFixed(2)}
+    `;
+  }
+
+  function calcularCompleto(){
+    const salario = Number(document.getElementById('s_salario').value);
+    const horas = Number(document.getElementById('s_horaextra').value);
+    const vt = Number(document.getElementById('s_vt').value);
+
+    const valorHora = salario / 220;
+    const horaExtra = valorHora * 1.5 * horas;
+
+    const bruto = salario + horaExtra;
+    const inss = bruto * 0.09;
+    const fgts = bruto * 0.08;
+    const liquido = bruto - inss - vt;
+
+    const res = document.getElementById('res_completo');
+    res.style.display = 'block';
+    res.innerHTML = `
+      <b>📄 Espelho de Folha – Empresa Exemplo</b><br><br>
+      Salário Base: R$ ${salario.toFixed(2)}<br>
+      Horas Extras: R$ ${horaExtra.toFixed(2)}<br>
+      <hr>
+      <b>Salário Bruto:</b> R$ ${bruto.toFixed(2)}<br>
+      INSS (9%): R$ ${inss.toFixed(2)}<br>
+      Vale Transporte: R$ ${vt.toFixed(2)}<br>
+      <hr>
+      <b>Salário Líquido:</b> R$ ${liquido.toFixed(2)}<br><br>
+      FGTS (8% – empresa): R$ ${fgts.toFixed(2)}
+    `;
+  }
+</script>
+
+</body>
+</html>
